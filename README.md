@@ -9,6 +9,7 @@ The codebase analyzes US Census/ACS data (2006-2024) for 515 Metropolitan Statis
 - **Information geometry** (Fisher metric on demographic manifolds)
 - **External shock analysis** (9/11, COVID-19 impacts)
 
+
 ## Repository Structure
 
 ```
@@ -19,6 +20,7 @@ The codebase analyzes US Census/ACS data (2006-2024) for 515 Metropolitan Statis
 ├── validation/            # Robustness tests & null models
 └── visualization/         # Figure generation for publication
 ```
+
 
 ## Prerequisites
 
@@ -368,20 +370,23 @@ export PYTHONPATH="${PYTHONPATH}:$(pwd)/src"
 ## Citation
 
 ```bibtex
-@mastersthesis{dissipative_urbanism_2024,
+@mastersthesis{dissipative_urbanism_2026,
   title={Dissipative Urbanism: Non-Equilibrium Thermodynamics in American Metropolitan Areas},
-  author={Harvard Graduate School of Design},
+  author={Roger Zeng},
   school={Harvard University},
-  year={2024},
-  note={Code repository: \url{https://github.com/...}}
+  year={2026},
+  note={Code repository: \url{https://github.com/rogerwzeng/dissipative-urbanism}}
 }
 ```
+
 
 ## License
 
 - **Code**: MIT License
 - **Data**: Public Domain (US Census Bureau)
 
+
 ## Contact
 
 For questions about reproduction or methodology, please open an issue in the repository.
+
